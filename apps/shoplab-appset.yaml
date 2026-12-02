@@ -18,7 +18,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: __GITOPS_REPO_URL__
+        repoURL: https://github.com/Kosit67/shoplab-gitops-user25.git
         targetRevision: main
         path: "overlays/{{.env}}"
       destination:
